@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Video SRT Combiner
+GenericName=Subtitle Burner
+Comment=Burn SRT subtitles into video files
+Exec=VideoSRTCombiner
+Icon=VideoSRTCombiner
+Terminal=false
+Categories=AudioVideo;Video;
+StartupNotify=true

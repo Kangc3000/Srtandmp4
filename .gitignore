@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+build/
+dist/
+*.spec.bak
+installer/build_ffmpeg/
+
+# Runtime ffmpeg (downloaded by the app, not the build)
+ffmpeg.exe
+ffprobe.exe
+ffmpeg
+ffprobe
+
+# Temp files written by the app
+_subburn_*.ass
+_subburn_*.srt
+_preview_frame*.png
+_ffmpeg_download.tmp.zip
+_test_*.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/

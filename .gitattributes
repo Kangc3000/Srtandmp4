@@ -1,0 +1,30 @@
+# Default: let Git handle line endings based on autocrlf.
+* text=auto
+
+# Unix scripts must stay LF so they run on macOS / Linux.
+*.sh        text eol=lf
+AppRun      text eol=lf
+*.desktop   text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+
+# Windows-only files keep CRLF.
+*.bat       text eol=crlf
+*.cmd       text eol=crlf
+*.ps1       text eol=crlf
+
+# Python source: LF (PEP 8 / black convention).
+*.py        text eol=lf
+*.spec      text eol=lf
+*.iss       text eol=crlf
+
+# Binary files — never touch.
+*.png       binary
+*.ico       binary
+*.icns      binary
+*.exe       binary
+*.dll       binary
+*.dmg       binary
+*.AppImage  binary
+*.zip       binary
+*.tar.xz    binary
